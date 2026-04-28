@@ -1,0 +1,12 @@
+{
+  "name": "pixplay-gateway",
+  "version": "1.0.0",
+  "description": "PixPlay - Um gateway de pagamento falso para testes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
